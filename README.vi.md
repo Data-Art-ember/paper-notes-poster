@@ -49,6 +49,18 @@ Trên giấy Tuyên, mặt trời son còn treo giữa hai sườn núi. Sang b�
 
 Nhìn qua sông, bạn sẽ thấy một mái chợ rồi hai nếp nhà. Chính quãng bờ vắng ở giữa gợi hai chữ “lác đác” trong thơ Bà Huyện Thanh Quan.
 
+## Dàn nhạc trong bóng đêm
+
+*C · Đêm Màng Tơ · Gemini*
+
+Một dải sáng lách qua khe cửa phòng hòa nhạc. Hãy tìm người kéo vĩ cầm quàng khăn san hô giữa những vòng rãnh đĩa than, rồi nhìn vào bóng người ấy để thấy cả một thánh đường.
+
+| Khe cửa phòng hòa nhạc | Đấu trường đĩa than khuông nhạc | Mặt cắt chiếc hộp nhạc cổ | Bóng đổ thánh đường giao hưởng | Cầu thang phím dương cầm |
+| --- | --- | --- | --- | --- |
+| [![Khe cửa phòng hòa nhạc](docs/art/orchestra-01.webp)](docs/art/orchestra-01.jpg) | [![Đấu trường đĩa than khuông nhạc](docs/art/orchestra-02.webp)](docs/art/orchestra-02.jpg) | [![Mặt cắt chiếc hộp nhạc cổ](docs/art/orchestra-03.webp)](docs/art/orchestra-03.jpg) | [![Bóng đổ thánh đường giao hưởng](docs/art/orchestra-04.webp)](docs/art/orchestra-04.jpg) | [![Cầu thang phím dương cầm](docs/art/orchestra-05.webp)](docs/art/orchestra-05.jpg) |
+
+Nhóm C mặc định tạo bốn tranh dọc 9:16 không chữ. Mỗi tranh có góc nhìn riêng. Tranh đầu qua thẩm định làm mẫu chất liệu và màu sắc cho cả bộ.
+
 ## Bộ ảnh tham chiếu
 
 Một ô cửa ấm giữa trời tuyết, chiếc ô đỏ cuối ngõ, chút xanh non in xuống mặt hồ. Trong mỗi bức, mắt người xem đều có một nơi để dừng lại.
@@ -65,10 +77,10 @@ Một ô cửa ấm giữa trời tuyết, chiếc ô đỏ cuối ngõ, chút x
 
 Từ ý thơ, Paper Notes chọn góc nhìn, tỷ lệ và hai ảnh mẫu khác đề tài. Skill lưu bản kế hoạch bảy mục vào `PromptPlan.md` trước khi vẽ. Khi cảnh đã ổn, công cụ dàn chữ mới đặt nhan đề và phụ đề lên tranh. Bạn có thể thay chữ mà vẫn giữ nguyên cảnh.
 
-Bước cuối xem lại ý thơ, chất liệu, tỷ lệ, chữ và cảm xúc. Codex có thể nhờ một trợ lý khác thẩm định nếu môi trường hỗ trợ. Gói tải có hai phông Minh Nguyên, tám ảnh tham chiếu và bốn bản hoàn thiện.
+Bước cuối xem lại ý thơ, chất liệu, tỷ lệ, chữ và cảm xúc. Codex có thể nhờ một trợ lý khác thẩm định nếu môi trường hỗ trợ. Gói tải có hai phông Minh Nguyên, 16 ảnh tham chiếu và bốn bản hoàn thiện.
 
 Tám ảnh tham chiếu đều do AI tạo. Gemini dựng hai bộ Thu điếu và Vân nhai cổ tự trong Antigravity. Cặp tranh Qua Đèo Ngang được tạo bằng ImageGen trong Codex. Phần chữ được dàn riêng bằng phông Minh Nguyên. Tranh tạo trong Codex có thể khác các mẫu này.
 
-[**Tải skill · ZIP 31.4 MB**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Xem bộ tranh](https://data-art-ember.github.io/paper-notes-poster/vi/)
+[**Tải skill · ZIP v1.1**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Xem bộ tranh](https://data-art-ember.github.io/paper-notes-poster/vi/)
 
 [Nguồn ảnh và phông chữ](NOTICE.md) · [Giấy phép phông](fonts/OFL.txt) · [Quy trình của skill](SKILL.md) · [Sổ tay mỹ thuật](references/luat-my-thuat-tong.md)

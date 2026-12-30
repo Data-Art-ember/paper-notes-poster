@@ -49,6 +49,18 @@ On Xuan paper, a vermilion sun hangs between two ridges. In plaster, the last li
 
 Across the river, a market stall and two houses stand a long way apart. The empty stretches of bank give shape to two words in Bà Huyện Thanh Quan’s poem, “lác đác”, or “few and far between”.
 
+## Orchestra After Dark
+
+*C · Luminous silk paper · Gemini*
+
+A thread of light slips through a concert hall door. Follow the violinist in the coral scarf as a record becomes an amphitheatre and a shadow opens into a cathedral.
+
+| The Concert Hall Door | Vinyl Amphitheatre | Inside the Music Box | A Cathedral in Shadow | Piano Staircase |
+| --- | --- | --- | --- | --- |
+| [![The Concert Hall Door](docs/art/orchestra-01.webp)](docs/art/orchestra-01.jpg) | [![Vinyl Amphitheatre](docs/art/orchestra-02.webp)](docs/art/orchestra-02.jpg) | [![Inside the Music Box](docs/art/orchestra-03.webp)](docs/art/orchestra-03.jpg) | [![A Cathedral in Shadow](docs/art/orchestra-04.webp)](docs/art/orchestra-04.jpg) | [![Piano Staircase](docs/art/orchestra-05.webp)](docs/art/orchestra-05.jpg) |
+
+Night scenes default to four unlettered 9:16 works. Each takes a different viewpoint. The first approved image sets the materials and palette for the rest.
+
 ## The reference collection
 
 Look for the warm window in the snow, the umbrella at the end of the lane, the first green leaves reflected in a pond. Each study gives the eye one place to land.
@@ -65,10 +77,10 @@ Look for the warm window in the snow, the umbrella at the end of the lane, the f
 
 The skill reads the brief for tone and scale, selects two studies from a different subject and writes a seven-part `PromptPlan.md`. It draws a clean plate first. The bundled typesetter adds the four-character title and Latin captions so you can change the words without redrawing the landscape.
 
-The final review covers the brief, material, scale, typography and mood. Codex can request a separate reviewer where available. The two Minh Nguyên fonts, eight references and four finished examples are included.
+The final review covers the brief, material, scale, typography and mood. Codex can request a separate reviewer where available. The two Minh Nguyên fonts, sixteen references and four finished examples are included.
 
 The eight studies are AI-generated references. Gemini created the Thu điếu and Vân nhai cổ tự pairs in Antigravity. The Qua Đèo Ngang pair was made with ImageGen in Codex. The titles were set separately with Minh Nguyên. Your results in Codex will vary.
 
-[**Download skill · ZIP 31.4 MB**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Visit the gallery](https://data-art-ember.github.io/paper-notes-poster/)
+[**Download skill · ZIP v1.1**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Visit the gallery](https://data-art-ember.github.io/paper-notes-poster/)
 
 [Credits and artwork](NOTICE.md) · [Font license](fonts/OFL.txt) · [Skill instructions](SKILL.md) · [Art guide in Vietnamese](references/luat-my-thuat-tong.md)

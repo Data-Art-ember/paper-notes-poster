@@ -1,22 +1,41 @@
 ---
 name: paper-notes-poster
-description: Create or critique Paper Notes 3:4 relief posters from a poem, memory or scene, with Xuan paper or scraped plaster, verified chữ Nôm or Hán-Nôm typography and a visual review. Dùng khi tạo hoặc góp ý poster Paper Notes, tranh thơ nổi trên giấy Tuyên hoặc thạch cao.
+description: Create or critique Paper Notes relief posters and 9:16 luminous silk-paper night scenes from a poem, memory or scene, with Xuan paper or scraped plaster, verified chữ Nôm or Hán-Nôm typography and a visual review. Dùng khi tạo hoặc góp ý poster Paper Notes, tranh thơ nổi trên giấy Tuyên hoặc thạch cao và tranh Đêm Màng Tơ nhóm C trên vải tối.
 ---
 
 # Paper Notes
 
-Respond in the user's language. Follow the six stages below for a finished poster. For a critique, a prompt or typesetting alone, complete only the requested stages. Read [the art guide](references/luat-my-thuat-tong.md) for the eight design principles, reference matrix, design brief and review rubric. The visual examples are in [references/images](references/images/). Resolve paths relative to this file. Keep work in the user's project, outside the installed skill.
+Respond in the user's language. Follow the six stages below for a finished poster. For a critique, a prompt or typesetting alone, complete only the requested stages. For A/B read [the art guide](references/luat-my-thuat-tong.md) for the eight design principles, reference matrix, design brief and review rubric. The visual examples are in [references/images](references/images/). Resolve paths relative to this file. Keep work in the user's project, outside the installed skill.
 
 ## 1. Read the subject closely
 
 Find the detail that gives the scene its meaning. In Nguyễn Khuyến’s *Thu điếu*, “trong veo” calls for visible stones under clear water and “bé tẻo teo” for open water around a distant skiff. Translate mood, scale, light and season into things the viewer can see. Honor the user's exclusions.
 
-Choose one treatment unless the user asks for both. For a pair, keep the narrative moment and the title consistent.
+Choose the requested treatment(s). Default to one A or B poster for a conventional 3:4 brief. For an A/B comparison create one of each. For C follow the separate workflow below. For a pair, keep the narrative moment and the title consistent.
 
 | Treatment | Material and type |
 | --- | --- |
 | A · Giấy Tuyên | Warm ivory Xuan paper. Fibres rise into waves, mist or a torn edge. Minh Nguyên Regular, charcoal rule, a descending side caption beside a hairline. The study number is optional. |
 | B · Thạch cao | White plaster scraped with a palette knife. Keep scattered pigment next to its source. Minh Nguyên ExtraLight, rule in the accent colour, ascending PAPER / MEMORY, study number at the foot. |
+| C · Đêm Màng Tơ | Translucent luminous paper and ivory relief on dark woven linen. Default to four different unlettered 9:16 works unless the user specifies another count. |
+
+### C only · Night scenes
+
+Read [the C guide](references/luat-nhom-c-dem-mang-to.md) for all C work. Keep its rules separate from the A/B instructions below. For mixed requests apply each workflow only to the corresponding images.
+
+1. Pick the indigo and cinnabar palette by default or one of the four alternatives. Use one giant metaphor containing finely carved architecture, 50–71% open dark linen and one tiny figure. Default to an ivory-robed traveller with a vermilion umbrella unless the brief specifies a character.
+2. Before drawing, save a shared `PromptPlan.md` in a fresh project output folder. Give each work its own concept, palette, composition, exclusions, scale, reflections, format, lettering choice and full text-free prompt. Derive distinct silhouettes, viewpoints and metaphors from the subject. For four works invent at least three fresh compositions, ideally all four. Never default to the ribbon, droplet, mirror and inverted flock sequence. The ten techniques in section 3 are optional. For the first image open two unrelated material studies from C1–C8, avoiding C3. Borrow texture only. Exclude traditional curved roofs for contemporary subjects unless requested.
+3. Use Codex built-in image generation sequentially. Preserve each clean plate. Complete steps 4–6 for each image before generating the next. Use the first independently approved work as the Master Anchor for all subsequent images, optionally adding another approved work from the series. Match linen, paper, architecture, palette and character while changing the composition. Never use a draft as an anchor. If review is unavailable or unsuccessful after the revision limit, disclose it and use the original material studies for remaining works.
+4. Skip lettering by default. Only when requested, reserve clear dark space at left, use 9:16 or 3:4, verify the four glyphs and reading as in stage 2 below and follow stage 4 with `--mode C`, `--vertical "SILK  /  NIGHT"` and a rule matching the single accent. Use ivory type blended with linen grain. Example for a lettered work:
+
+```sh
+uv run "$SKILL_DIR/scripts/typeset_poster.py" --input night.jpg --output night.png --mode C --title-line1 雲鯨 --title-line2 古鎮 --en-line1 WHALE --en-line2 CITADEL --study 01 --dash-color '#B0452C'
+```
+
+5. Inspect every image and measure the figure (3.5–6.3% of height, 4.9–8.4% including umbrella) and sole accent (0.036–0.122% of area). Check vertical alignment of reflections, avoid ghost figures and inspect any optional type.
+6. Follow the independent review and delivery procedure in stage 6 below using the C guide’s five axes, matching C studies and all works so far. Score each work separately and check diversity across the set. Revise only affected images. For unlettered work omit title translation. Deliver the whole set and plan.
+
+### A/B only
 
 Choose a composition from the subject's spatial structure.
 
@@ -60,7 +79,7 @@ Open the PNG at page size and zoom in on the type. Compare the title box reporte
 
 ## 6. Ask for an independent visual review
 
-For a full poster, use a separate reviewer subagent when supported and permitted. Give the reviewer the user brief, `PromptPlan.md`, matching studies, a relevant finished benchmark and the new PNG. Ask for a fresh assessment using the guide's five axes, a visual observation per score, and the smallest useful correction. Do not prime the reviewer with previous scores.
+For a full poster or artwork set, use a separate reviewer subagent when supported and permitted. Give the reviewer the user brief, `PromptPlan.md`, matching studies, a relevant finished benchmark if available and the new PNG. Ask for a fresh assessment using the guide's five axes, a visual observation per score, and the smallest useful correction. Do not prime the reviewer with previous scores.
 
 Aim for a mean of at least 9.3/10 and at least 9.0 on every axis. These are editorial targets. If needed, update the plan, correct the affected stage and review again, up to two revision rounds. If independent review is unavailable, perform the same checks and clearly label the result as self-reviewed. Never claim an independent pass without one.
 
