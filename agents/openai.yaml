@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Notes Poster"
+  short_description: "Poster giấy Tuyên và thạch cao với chữ Nôm"
+  default_prompt: "Dùng $paper-notes-poster để chuyển một câu thơ thành poster 3:4 có chữ Nôm. Hãy chọn chất liệu phù hợp với ý thơ."
