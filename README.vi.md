@@ -39,6 +39,16 @@ Trong *Vân nhai cổ tự*, có lúc chùa chỉ là một mái ngói mờ sau 
 |:---:|:---:|
 | [![Nhà sư đứng trên vách đá nhìn qua biển mây bằng giấy. Mái chùa thấp thoáng phía xa.](docs/art/golden_A_van_nhai_co_tu.webp)](references/images/golden_A_van_nhai_co_tu.png) | [![Thấp dưới vách chùa đỏ son là bóng người đi một mình trên tuyết.](docs/art/golden_B_van_nhai_co_tu.webp)](references/images/golden_B_van_nhai_co_tu.png) |
 
+## Qua Đèo Ngang · Bóng xế tà
+
+Trên giấy Tuyên, mặt trời son còn treo giữa hai sườn núi. Sang bản thạch cao, nắng chỉ còn vương trên ngọn cỏ. Sắc son giờ nằm trên vai áo người gùi củi.
+
+| **Giấy Tuyên · Codex** | **Thạch cao · Codex** |
+|:---:|:---:|
+| [![Bốn tiều phu trên dốc, xa xa là chợ ven sông dưới mặt trời son.](docs/art/qua_deo_ngang_A.webp)](docs/art/qua_deo_ngang_A.png) | [![Người áo son gùi củi dưới vách đá, bên kia sông có hai nếp nhà.](docs/art/qua_deo_ngang_B.webp)](docs/art/qua_deo_ngang_B.png) |
+
+Nhìn qua sông, bạn sẽ thấy một mái chợ rồi hai nếp nhà. Chính quãng bờ vắng ở giữa gợi hai chữ “lác đác” trong thơ Bà Huyện Thanh Quan.
+
 ## Bộ ảnh tham chiếu
 
 Một ô cửa ấm giữa trời tuyết, chiếc ô đỏ cuối ngõ, chút xanh non in xuống mặt hồ. Trong mỗi bức, mắt người xem đều có một nơi để dừng lại.
@@ -57,7 +67,7 @@ Từ ý thơ, Paper Notes chọn góc nhìn, tỷ lệ và hai ảnh mẫu khác
 
 Bước cuối xem lại ý thơ, chất liệu, tỷ lệ, chữ và cảm xúc. Codex có thể nhờ một trợ lý khác thẩm định nếu môi trường hỗ trợ. Gói tải có hai phông Minh Nguyên, tám ảnh tham chiếu và bốn bản hoàn thiện.
 
-Tám ảnh tham chiếu đều do AI tạo. Bốn cảnh minh hoạ do Gemini dựng trong Antigravity. Phần chữ được dàn riêng bằng phông Minh Nguyên. Tranh tạo trong Codex có thể khác các mẫu này.
+Tám ảnh tham chiếu đều do AI tạo. Gemini dựng hai bộ Thu điếu và Vân nhai cổ tự trong Antigravity. Cặp tranh Qua Đèo Ngang được tạo bằng ImageGen trong Codex. Phần chữ được dàn riêng bằng phông Minh Nguyên. Tranh tạo trong Codex có thể khác các mẫu này.
 
 [**Tải skill · ZIP 31.4 MB**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Xem bộ tranh](https://data-art-ember.github.io/paper-notes-poster/vi/)
 

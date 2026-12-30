@@ -4,7 +4,7 @@ Paper Notes is a poster-making skill from [Data Art Ember](https://github.com/Da
 
 ## Artwork
 
-The collection includes eight AI-generated reference posters and four finished examples. The plates for *Thu điếu* (A V3, B V2) and *Vân nhai cổ tự* (A V4, B V3) were created with Gemini in Antigravity. The titles and captions were typeset separately. The gallery credits those examples to their actual workflow. Results in Codex depend on the image model and the brief.
+The collection includes eight AI-generated reference posters and six finished examples. The plates for *Thu điếu* (A V3, B V2) and *Vân nhai cổ tự* (A V4, B V3) were created with Gemini in Antigravity. The two *Qua Đèo Ngang* plates were created with ImageGen in Codex. The titles and captions were typeset separately. The gallery credits those examples to their actual workflow. Results in Codex depend on the image model and the brief.
 
 The images are shared as visual references for the skill. Rights in the original artwork remain with the respective rights holders. The font licence applies to the fonts alone.
 

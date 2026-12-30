@@ -39,6 +39,16 @@ In *Vân nhai cổ tự*, a temple emerges twice. First, a distant roof across a
 |:---:|:---:|
 | [![A monk stands above clouds of raised paper. A distant temple is just visible across the gap.](docs/art/golden_A_van_nhai_co_tu.webp)](references/images/golden_A_van_nhai_co_tu.png) | [![A vermilion wall and a tiled roof rise from the cliff above a lone figure in snow.](docs/art/golden_B_van_nhai_co_tu.webp)](references/images/golden_B_van_nhai_co_tu.png) |
 
+## Qua Đèo Ngang · Crossing Ngang Pass at Dusk
+
+On Xuan paper, a vermilion sun hangs between two ridges. In plaster, the last light catches the tips of the grass. Look for that same red on a woodcutter’s shoulder.
+
+| **Xuan paper · Codex** | **White plaster · Codex** |
+|:---:|:---:|
+| [![Four woodcutters on a slope above a riverside market under a vermilion sun.](docs/art/qua_deo_ngang_A.webp)](docs/art/qua_deo_ngang_A.png) | [![A woodcutter in red bends under a load of firewood. Two houses stand across the river.](docs/art/qua_deo_ngang_B.webp)](docs/art/qua_deo_ngang_B.png) |
+
+Across the river, a market stall and two houses stand a long way apart. The empty stretches of bank give shape to two words in Bà Huyện Thanh Quan’s poem, “lác đác”, or “few and far between”.
+
 ## The reference collection
 
 Look for the warm window in the snow, the umbrella at the end of the lane, the first green leaves reflected in a pond. Each study gives the eye one place to land.
@@ -57,7 +67,7 @@ The skill reads the brief for tone and scale, selects two studies from a differe
 
 The final review covers the brief, material, scale, typography and mood. Codex can request a separate reviewer where available. The two Minh Nguyên fonts, eight references and four finished examples are included.
 
-The eight studies are AI-generated references. Gemini created the four featured scenes in Antigravity. The titles were set separately with Minh Nguyên. Your results in Codex will vary.
+The eight studies are AI-generated references. Gemini created the Thu điếu and Vân nhai cổ tự pairs in Antigravity. The Qua Đèo Ngang pair was made with ImageGen in Codex. The titles were set separately with Minh Nguyên. Your results in Codex will vary.
 
 [**Download skill · ZIP 31.4 MB**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Visit the gallery](https://data-art-ember.github.io/paper-notes-poster/)
 
