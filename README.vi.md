@@ -61,6 +61,16 @@ Một dải sáng lách qua khe cửa phòng hòa nhạc. Hãy tìm người ké
 
 Nhóm C mặc định tạo bốn tranh dọc 9:16 không chữ. Mỗi tranh có góc nhìn riêng. Tranh đầu qua thẩm định làm mẫu chất liệu và màu sắc cho cả bộ.
 
+## Thần thú & Chủ nhân
+
+*C · Mặc Lục Tùng & Chu Sa · Codex*
+
+Hãy tìm dải khăn son. Dưới chín đuôi hồ ly, bên môi Cự Côn hay trên thành cổ khắc vào mai Long Quy, người chủ vẫn chỉ khẽ nâng tay. Đến Kỳ Lân chín sừng cũng cúi đầu.
+
+| Cửu Vĩ Linh Hồ | Cự Côn | Thần Phượng và Long Quy | Kỳ Lân chín sừng |
+| --- | --- | --- | --- |
+| [![Cửu Vĩ Linh Hồ](docs/art/beasts-01.webp)](docs/art/beasts-01.png) | [![Cự Côn](docs/art/beasts-02.webp)](docs/art/beasts-02.png) | [![Thần Phượng và Long Quy](docs/art/beasts-03.webp)](docs/art/beasts-03.png) | [![Kỳ Lân chín sừng](docs/art/beasts-04.webp)](docs/art/beasts-04.png) |
+
 ## Bộ ảnh tham chiếu
 
 Một ô cửa ấm giữa trời tuyết, chiếc ô đỏ cuối ngõ, chút xanh non in xuống mặt hồ. Trong mỗi bức, mắt người xem đều có một nơi để dừng lại.

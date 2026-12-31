@@ -61,6 +61,16 @@ A thread of light slips through a concert hall door. Follow the violinist in the
 
 Night scenes default to four unlettered 9:16 works. Each takes a different viewpoint. The first approved image sets the materials and palette for the rest.
 
+## Mythical Beasts and Their Master
+
+*C · Pine green and cinnabar · Codex*
+
+Look for the cinnabar scarf. Beneath nine tails, beside the great Kun, atop a citadel carved into a shell, the same small figure raises a hand. Even the nine-horned qilin bows.
+
+| Nine-Tailed Fox | The Great Kun | Phoenix and Dragon Turtle | Nine-Horned Qilin |
+| --- | --- | --- | --- |
+| [![Nine-Tailed Fox](docs/art/beasts-01.webp)](docs/art/beasts-01.png) | [![The Great Kun](docs/art/beasts-02.webp)](docs/art/beasts-02.png) | [![Phoenix and Dragon Turtle](docs/art/beasts-03.webp)](docs/art/beasts-03.png) | [![Nine-Horned Qilin](docs/art/beasts-04.webp)](docs/art/beasts-04.png) |
+
 ## The reference collection
 
 Look for the warm window in the snow, the umbrella at the end of the lane, the first green leaves reflected in a pond. Each study gives the eye one place to land.
