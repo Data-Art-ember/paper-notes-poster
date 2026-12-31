@@ -1,24 +1,70 @@
-# Paper Notes · Poetry in relief
+# Paper Notes · One skill, three styles
 
 [Tiếng Việt](README.vi.md)　·　[**Download skill ↓**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Visit the gallery ↗](https://data-art-ember.github.io/paper-notes-poster/)　·　[8 visual studies](https://data-art-ember.github.io/paper-notes-poster/#studies)
 
-Give Codex a line of verse you keep coming back to. Paper Notes turns it into a 3:4 poster with the warmth of Xuan paper or the texture of white plaster and a title set in Vietnamese **chữ Nôm**.
+Begin with a poem, a street you remember or a creature from a legend. Paper Notes turns it into a relief on Xuan paper, a plaster poster or a night scene lit from within.
 
 ```sh
 git clone --depth 1 https://github.com/Data-Art-ember/paper-notes-poster ~/.codex/skills/paper-notes-poster
 ```
 
-| **Thu điếu · Xuan paper A V3** | **Thu điếu · White plaster B V2** |
-|:---:|:---:|
-| [![A tiny fishing boat drifts under a branch with a few amber leaves. Mist lifts off an ivory paper pond.](docs/art/golden_A_thu_dieu.webp)](references/images/golden_A_thu_dieu.png) | [![A red shirt and a single ring of ripples on dark water framed by scraped white plaster.](docs/art/golden_B_thu_dieu.webp)](references/images/golden_B_thu_dieu.png) |
+| Xuan paper | White plaster | Night art |
+| :---: | :---: | :---: |
+| [![Xuan paper](docs/art/golden_A_thu_dieu.webp)](https://data-art-ember.github.io/paper-notes-poster/#xuan) | [![White plaster](docs/art/golden_B_van_nhai_co_tu.webp)](https://data-art-ember.github.io/paper-notes-poster/#plaster) | [![Night art](docs/art/saigon-01.webp)](https://data-art-ember.github.io/paper-notes-poster/#night) |
 
-A few russet leaves, a fishing line, a boat small enough to lose in the mist. In Nguyễn Khuyến’s *Thu điếu*, an entire autumn fits inside a pond.
+## Xuan paper · A · 3:4
 
-> *Ao thu lạnh lẽo nước trong veo,*<br>
-> *Một chiếc thuyền câu bé tẻo teo.*<br>
-> Nguyễn Khuyến, **Thu điếu**
+Look for the little fishing boat in Nguyễn Khuyến’s autumn pond. The same ivory fibres that form ripples on the water rise into banks of mist around the temple.
 
-In the paper edition, the mist dissolves into the page. In plaster, a rough white edge catches the light. The four characters in the upper left read *Câu cá mùa thu*, “Fishing in Autumn”.
+| Autumn Fishing | Cliffside Temple | Ngang Pass at Dusk |
+| :---: | :---: | :---: |
+| [![Autumn Fishing](docs/art/golden_A_thu_dieu.webp)](docs/art/golden_A_thu_dieu.png) | [![Cliffside Temple](docs/art/golden_A_van_nhai_co_tu.webp)](docs/art/golden_A_van_nhai_co_tu.png) | [![Ngang Pass at Dusk](docs/art/qua_deo_ngang_A.webp)](docs/art/qua_deo_ngang_A.png) |
+
+## White plaster · B · 3:4
+
+A palette knife breaks the white surface. Follow the flecks of vermilion from a fishing skiff to a temple wall and the last light on Ngang Pass.
+
+| Autumn Fishing | Cliffside Temple | Ngang Pass at Dusk |
+| :---: | :---: | :---: |
+| [![Autumn Fishing](docs/art/golden_B_thu_dieu.webp)](docs/art/golden_B_thu_dieu.png) | [![Cliffside Temple](docs/art/golden_B_van_nhai_co_tu.webp)](docs/art/golden_B_van_nhai_co_tu.png) | [![Ngang Pass at Dusk](docs/art/qua_deo_ngang_B.webp)](docs/art/qua_deo_ngang_B.png) |
+
+## C · Night art · 9:16
+
+On dark linen, light passes through thin layers of paper. A single spot of colour marks the person who gives each immense world its scale. Four series, sixteen unlettered works.
+
+[Rainy Saigon & Phin Coffee](https://data-art-ember.github.io/paper-notes-poster/#saigon) · [The Lighthouse & the Lonely Sea at Night](https://data-art-ember.github.io/paper-notes-poster/#lighthouse) · [Orchestra After Dark](https://data-art-ember.github.io/paper-notes-poster/#orchestra) · [Mythical Beasts and Their Master](https://data-art-ember.github.io/paper-notes-poster/#beasts)
+
+### Rainy Saigon & Phin Coffee · Charcoal and lapis · Codex
+
+A drop hangs from a coffee filter. Inside it, a scooter waits in a wet alley. Follow the blue umbrella past the old balconies to Mống Bridge.
+
+| An Alley in a Drop | Balconies in the Rain | Moon at Mống Bridge | Birds on the Wires |
+| :---: | :---: | :---: | :---: |
+| [![An Alley in a Drop](docs/art/saigon-01.webp)](docs/art/saigon-01.png) | [![Balconies in the Rain](docs/art/saigon-02.webp)](docs/art/saigon-02.png) | [![Moon at Mống Bridge](docs/art/saigon-03.webp)](docs/art/saigon-03.png) | [![Birds on the Wires](docs/art/saigon-04.webp)](docs/art/saigon-04.png) |
+
+### The Lighthouse & the Lonely Sea at Night · Indigo and cinnabar · Codex
+
+A wave hardens into a cliff. A harbour drifts inside a bottle. A folded boat carries an entire town. On shore, one red scarf catches the wind.
+
+| The Wave Cliff | Harbour in a Bottle | Paper Town |
+| :---: | :---: | :---: |
+| [![The Wave Cliff](docs/art/lighthouse-01.webp)](docs/art/lighthouse-01.png) | [![Harbour in a Bottle](docs/art/lighthouse-02.webp)](docs/art/lighthouse-02.png) | [![Paper Town](docs/art/lighthouse-04.webp)](docs/art/lighthouse-04.png) |
+
+### Orchestra After Dark · Luminous silk paper · Gemini
+
+A thread of light slips through a concert hall door. Follow the violinist in the coral scarf as a record becomes an amphitheatre and a shadow opens into a cathedral.
+
+| The Concert Hall Door | Vinyl Amphitheatre | Inside the Music Box | A Cathedral in Shadow | Piano Staircase |
+| :---: | :---: | :---: | :---: | :---: |
+| [![The Concert Hall Door](docs/art/orchestra-01.webp)](docs/art/orchestra-01.jpg) | [![Vinyl Amphitheatre](docs/art/orchestra-02.webp)](docs/art/orchestra-02.jpg) | [![Inside the Music Box](docs/art/orchestra-03.webp)](docs/art/orchestra-03.jpg) | [![A Cathedral in Shadow](docs/art/orchestra-04.webp)](docs/art/orchestra-04.jpg) | [![Piano Staircase](docs/art/orchestra-05.webp)](docs/art/orchestra-05.jpg) |
+
+### Mythical Beasts and Their Master · Pine green and cinnabar · Codex
+
+Look for the cinnabar scarf. Beneath nine tails, beside the great Kun, atop a citadel carved into a shell, the same small figure raises a hand. Even the nine-horned qilin bows.
+
+| Nine-Tailed Fox | The Great Kun | Phoenix and Dragon Turtle | Nine-Horned Qilin |
+| :---: | :---: | :---: | :---: |
+| [![Nine-Tailed Fox](docs/art/beasts-01.webp)](docs/art/beasts-01.png) | [![The Great Kun](docs/art/beasts-02.webp)](docs/art/beasts-02.png) | [![Phoenix and Dragon Turtle](docs/art/beasts-03.webp)](docs/art/beasts-03.png) | [![Nine-Horned Qilin](docs/art/beasts-04.webp)](docs/art/beasts-04.png) |
 
 ## Make your first poster
 
@@ -30,46 +76,6 @@ Start a new Codex chat and try this scene.
 ```text
 $paper-notes-poster At the last ferry crossing, a lantern still burns in the rain. Show it on warm Xuan paper. Leave the far bank in mist.
 ```
-
-## Vân nhai cổ tự · Cliffside Temple
-
-In *Vân nhai cổ tự*, a temple emerges twice. First, a distant roof across a bank of clouds. Then a vermilion wall so close it fills the sky. Follow the monk in red to see what the change in scale does.
-
-| **Vân nhai cổ tự · Xuan paper A V4** | **Vân nhai cổ tự · White plaster B V3** |
-|:---:|:---:|
-| [![A monk stands above clouds of raised paper. A distant temple is just visible across the gap.](docs/art/golden_A_van_nhai_co_tu.webp)](references/images/golden_A_van_nhai_co_tu.png) | [![A vermilion wall and a tiled roof rise from the cliff above a lone figure in snow.](docs/art/golden_B_van_nhai_co_tu.webp)](references/images/golden_B_van_nhai_co_tu.png) |
-
-## Qua Đèo Ngang · Crossing Ngang Pass at Dusk
-
-On Xuan paper, a vermilion sun hangs between two ridges. In plaster, the last light catches the tips of the grass. Look for that same red on a woodcutter’s shoulder.
-
-| **Xuan paper · Codex** | **White plaster · Codex** |
-|:---:|:---:|
-| [![Four woodcutters on a slope above a riverside market under a vermilion sun.](docs/art/qua_deo_ngang_A.webp)](docs/art/qua_deo_ngang_A.png) | [![A woodcutter in red bends under a load of firewood. Two houses stand across the river.](docs/art/qua_deo_ngang_B.webp)](docs/art/qua_deo_ngang_B.png) |
-
-Across the river, a market stall and two houses stand a long way apart. The empty stretches of bank give shape to two words in Bà Huyện Thanh Quan’s poem, “lác đác”, or “few and far between”.
-
-## Orchestra After Dark
-
-*C · Luminous silk paper · Gemini*
-
-A thread of light slips through a concert hall door. Follow the violinist in the coral scarf as a record becomes an amphitheatre and a shadow opens into a cathedral.
-
-| The Concert Hall Door | Vinyl Amphitheatre | Inside the Music Box | A Cathedral in Shadow | Piano Staircase |
-| --- | --- | --- | --- | --- |
-| [![The Concert Hall Door](docs/art/orchestra-01.webp)](docs/art/orchestra-01.jpg) | [![Vinyl Amphitheatre](docs/art/orchestra-02.webp)](docs/art/orchestra-02.jpg) | [![Inside the Music Box](docs/art/orchestra-03.webp)](docs/art/orchestra-03.jpg) | [![A Cathedral in Shadow](docs/art/orchestra-04.webp)](docs/art/orchestra-04.jpg) | [![Piano Staircase](docs/art/orchestra-05.webp)](docs/art/orchestra-05.jpg) |
-
-Night scenes default to four unlettered 9:16 works. Each takes a different viewpoint. The first approved image sets the materials and palette for the rest.
-
-## Mythical Beasts and Their Master
-
-*C · Pine green and cinnabar · Codex*
-
-Look for the cinnabar scarf. Beneath nine tails, beside the great Kun, atop a citadel carved into a shell, the same small figure raises a hand. Even the nine-horned qilin bows.
-
-| Nine-Tailed Fox | The Great Kun | Phoenix and Dragon Turtle | Nine-Horned Qilin |
-| --- | --- | --- | --- |
-| [![Nine-Tailed Fox](docs/art/beasts-01.webp)](docs/art/beasts-01.png) | [![The Great Kun](docs/art/beasts-02.webp)](docs/art/beasts-02.png) | [![Phoenix and Dragon Turtle](docs/art/beasts-03.webp)](docs/art/beasts-03.png) | [![Nine-Horned Qilin](docs/art/beasts-04.webp)](docs/art/beasts-04.png) |
 
 ## The reference collection
 
@@ -85,11 +91,11 @@ Look for the warm window in the snow, the umbrella at the end of the lane, the f
 
 ## Inside the skill
 
-The skill reads the brief for tone and scale, selects two studies from a different subject and writes a seven-part `PromptPlan.md`. It draws a clean plate first. The bundled typesetter adds the four-character title and Latin captions so you can change the words without redrawing the landscape.
+For Xuan paper and plaster, Paper Notes plans the scene and sets the title separately. For night art, it starts with four distinct compositions by default. The first approved work guides the palette and materials of the rest.
 
 The final review covers the brief, material, scale, typography and mood. Codex can request a separate reviewer where available. The two Minh Nguyên fonts, sixteen references and four finished examples are included.
 
-The eight studies are AI-generated references. Gemini created the Thu điếu and Vân nhai cổ tự pairs in Antigravity. The Qua Đèo Ngang pair was made with ImageGen in Codex. The titles were set separately with Minh Nguyên. Your results in Codex will vary.
+Gemini created Autumn Fishing, Cliffside Temple and Orchestra After Dark. The remaining works in the 22-piece collection were made in Codex. Titles on the relief posters were set separately in Minh Nguyên.
 
 [**Download skill · ZIP v1.1**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Visit the gallery](https://data-art-ember.github.io/paper-notes-poster/)
 

@@ -1,24 +1,70 @@
-# Paper Notes · Từ câu thơ đến tranh nổi trên giấy
+# Paper Notes · Một skill, ba phong cách
 
 [English](README.md)　·　[**Tải skill ↓**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Xem bộ tranh ↗](https://data-art-ember.github.io/paper-notes-poster/vi/)　·　[8 ảnh tham chiếu](https://data-art-ember.github.io/paper-notes-poster/vi/#studies)
 
-Gửi Codex một câu thơ bạn vẫn nhớ. Paper Notes dựng cảnh trên nền giấy Tuyên ngà hoặc thạch cao trắng, rồi dàn nhan đề **chữ Nôm** trên poster dọc 3:4.
+Từ một câu thơ, một góc phố hay một linh thú trong truyền thuyết, Paper Notes tạo nên tranh nổi trên giấy Tuyên, phù điêu thạch cao hoặc cảnh đêm sáng từ bên trong lớp giấy.
 
 ```sh
 git clone --depth 1 https://github.com/Data-Art-ember/paper-notes-poster ~/.codex/skills/paper-notes-poster
 ```
 
-| **Thu điếu · Giấy Tuyên A V3** | **Thu điếu · Thạch cao B V2** |
-|:---:|:---:|
-| [![Một chiếc thuyền câu nhỏ dưới cành thưa lá nâu. Sương trên mặt ao tan vào giấy ngà.](docs/art/golden_A_thu_dieu.webp)](references/images/golden_A_thu_dieu.png) | [![Áo đỏ và một vòng sóng trên mặt ao xanh thẫm, viền bằng những lớp thạch cao trắng.](docs/art/golden_B_thu_dieu.webp)](references/images/golden_B_thu_dieu.png) |
+| Giấy Tuyên | Thạch cao | Đêm tranh |
+| :---: | :---: | :---: |
+| [![Giấy Tuyên](docs/art/golden_A_thu_dieu.webp)](https://data-art-ember.github.io/paper-notes-poster/vi/#xuan) | [![Thạch cao](docs/art/golden_B_van_nhai_co_tu.webp)](https://data-art-ember.github.io/paper-notes-poster/vi/#plaster) | [![Đêm tranh](docs/art/saigon-01.webp)](https://data-art-ember.github.io/paper-notes-poster/vi/#night) |
 
-Một cành thưa lá nâu, một sợi dây câu, một con thuyền bé đến mức có thể lẫn vào sương. Trong *Thu điếu* của Nguyễn Khuyến, cả mùa thu nằm gọn trong một mặt ao.
+## Giấy Tuyên · A · 3:4
 
-> *Ao thu lạnh lẽo nước trong veo,*<br>
-> *Một chiếc thuyền câu bé tẻo teo.*<br>
-> Nguyễn Khuyến, **Thu điếu**
+Thử tìm chiếc thuyền câu bé tẻo teo trong ao thu của Nguyễn Khuyến. Những thớ giấy ngà vừa gợn thành sóng nước sang tranh bên đã hóa thành mây quanh mái chùa.
 
-Ở bản giấy Tuyên, sương trên mặt ao tan dần vào nền giấy. Sang bản thạch cao, ánh sáng dừng lại trên mép vữa. Bốn chữ góc trái đọc là *Câu cá mùa thu*.
+| Thu điếu | Vân nhai cổ tự | Qua Đèo Ngang |
+| :---: | :---: | :---: |
+| [![Thu điếu](docs/art/golden_A_thu_dieu.webp)](docs/art/golden_A_thu_dieu.png) | [![Vân nhai cổ tự](docs/art/golden_A_van_nhai_co_tu.webp)](docs/art/golden_A_van_nhai_co_tu.png) | [![Qua Đèo Ngang](docs/art/qua_deo_ngang_A.webp)](docs/art/qua_deo_ngang_A.png) |
+
+## Thạch cao · B · 3:4
+
+Vết dao cạo để lộ từng mảng màu dưới lớp thạch cao trắng. Cùng một sắc son, khi chỉ vừa đủ cho bóng người trên thuyền, khi phủ kín bức tường chùa.
+
+| Thu điếu | Vân nhai cổ tự | Qua Đèo Ngang |
+| :---: | :---: | :---: |
+| [![Thu điếu](docs/art/golden_B_thu_dieu.webp)](docs/art/golden_B_thu_dieu.png) | [![Vân nhai cổ tự](docs/art/golden_B_van_nhai_co_tu.webp)](docs/art/golden_B_van_nhai_co_tu.png) | [![Qua Đèo Ngang](docs/art/qua_deo_ngang_B.webp)](docs/art/qua_deo_ngang_B.png) |
+
+## C · Đêm tranh · 9:16
+
+Trên nền vải lanh tối, ánh sáng xuyên qua từng lớp giấy mỏng. Một chấm màu dẫn mắt về phía con người bé nhỏ giữa khung cảnh rộng lớn. Bốn bộ tranh gồm 16 tác phẩm không chữ.
+
+[Sài Gòn đêm mưa & Cà phê phin](https://data-art-ember.github.io/paper-notes-poster/vi/#saigon) · [Ngọn hải đăng & Biển đêm cô độc](https://data-art-ember.github.io/paper-notes-poster/vi/#lighthouse) · [Dàn nhạc trong bóng đêm](https://data-art-ember.github.io/paper-notes-poster/vi/#orchestra) · [Thần thú & Chủ nhân](https://data-art-ember.github.io/paper-notes-poster/vi/#beasts)
+
+### Sài Gòn đêm mưa & Cà phê phin · Huyền Thạch & Lam Lưu Ly · Codex
+
+Một giọt cà phê còn treo dưới đáy phin. Trong giọt ấy, chiếc xe máy nép bên hiên hẻm ướt. Theo chiếc ô lam qua dãy ban công cũ, bạn sẽ gặp vầng trăng dưới cầu Mống.
+
+| Con hẻm trong giọt phin | Sóng ban công | Trăng cầu Mống | Dây điện hóa chim giấy |
+| :---: | :---: | :---: | :---: |
+| [![Con hẻm trong giọt phin](docs/art/saigon-01.webp)](docs/art/saigon-01.png) | [![Sóng ban công](docs/art/saigon-02.webp)](docs/art/saigon-02.png) | [![Trăng cầu Mống](docs/art/saigon-03.webp)](docs/art/saigon-03.png) | [![Dây điện hóa chim giấy](docs/art/saigon-04.webp)](docs/art/saigon-04.png) |
+
+### Ngọn hải đăng & Biển đêm cô độc · Đêm Chàm & Chu Sa · Codex
+
+Sóng dựng thành vách đá, bến cảng trôi trong chai, cả thị trấn theo con thuyền giấy ra khơi. Trên bờ, một dải khăn son vẫn bay trong gió.
+
+| Vách sóng | Bên trong chai | Thị trấn giấy |
+| :---: | :---: | :---: |
+| [![Vách sóng](docs/art/lighthouse-01.webp)](docs/art/lighthouse-01.png) | [![Bên trong chai](docs/art/lighthouse-02.webp)](docs/art/lighthouse-02.png) | [![Thị trấn giấy](docs/art/lighthouse-04.webp)](docs/art/lighthouse-04.png) |
+
+### Dàn nhạc trong bóng đêm · Đêm Màng Tơ · Gemini
+
+Một dải sáng lách qua khe cửa phòng hòa nhạc. Hãy tìm người kéo vĩ cầm quàng khăn san hô giữa những vòng rãnh đĩa than, rồi nhìn vào bóng người ấy để thấy cả một thánh đường.
+
+| Khe cửa phòng hòa nhạc | Đấu trường đĩa than khuông nhạc | Mặt cắt chiếc hộp nhạc cổ | Bóng đổ thánh đường giao hưởng | Cầu thang phím dương cầm |
+| :---: | :---: | :---: | :---: | :---: |
+| [![Khe cửa phòng hòa nhạc](docs/art/orchestra-01.webp)](docs/art/orchestra-01.jpg) | [![Đấu trường đĩa than khuông nhạc](docs/art/orchestra-02.webp)](docs/art/orchestra-02.jpg) | [![Mặt cắt chiếc hộp nhạc cổ](docs/art/orchestra-03.webp)](docs/art/orchestra-03.jpg) | [![Bóng đổ thánh đường giao hưởng](docs/art/orchestra-04.webp)](docs/art/orchestra-04.jpg) | [![Cầu thang phím dương cầm](docs/art/orchestra-05.webp)](docs/art/orchestra-05.jpg) |
+
+### Thần thú & Chủ nhân · Mặc Lục Tùng & Chu Sa · Codex
+
+Hãy tìm dải khăn son. Dưới chín đuôi hồ ly, bên môi Cự Côn hay trên thành cổ khắc vào mai Long Quy, người chủ vẫn chỉ khẽ nâng tay. Đến Kỳ Lân chín sừng cũng cúi đầu.
+
+| Cửu Vĩ Linh Hồ | Cự Côn | Thần Phượng và Long Quy | Kỳ Lân chín sừng |
+| :---: | :---: | :---: | :---: |
+| [![Cửu Vĩ Linh Hồ](docs/art/beasts-01.webp)](docs/art/beasts-01.png) | [![Cự Côn](docs/art/beasts-02.webp)](docs/art/beasts-02.png) | [![Thần Phượng và Long Quy](docs/art/beasts-03.webp)](docs/art/beasts-03.png) | [![Kỳ Lân chín sừng](docs/art/beasts-04.webp)](docs/art/beasts-04.png) |
 
 ## Làm bức tranh đầu tiên
 
@@ -30,46 +76,6 @@ Mở cuộc trò chuyện mới trong Codex và thử cảnh sau.
 ```text
 $paper-notes-poster Chuyến đò cuối vừa rời bến. Trong mưa vẫn còn một ngọn đèn. Dựng cảnh trên giấy Tuyên ngà, để bờ bên kia chìm trong sương.
 ```
-
-## Vân nhai cổ tự · Chùa xưa trên vách mây
-
-Trong *Vân nhai cổ tự*, có lúc chùa chỉ là một mái ngói mờ sau mây. Có lúc tường son choán cả góc trời. Hãy nhìn theo bóng áo đỏ để thấy khoảng cách trong tranh đã đổi thế nào.
-
-| **Vân nhai cổ tự · Giấy Tuyên A V4** | **Vân nhai cổ tự · Thạch cao B V3** |
-|:---:|:---:|
-| [![Nhà sư đứng trên vách đá nhìn qua biển mây bằng giấy. Mái chùa thấp thoáng phía xa.](docs/art/golden_A_van_nhai_co_tu.webp)](references/images/golden_A_van_nhai_co_tu.png) | [![Thấp dưới vách chùa đỏ son là bóng người đi một mình trên tuyết.](docs/art/golden_B_van_nhai_co_tu.webp)](references/images/golden_B_van_nhai_co_tu.png) |
-
-## Qua Đèo Ngang · Bóng xế tà
-
-Trên giấy Tuyên, mặt trời son còn treo giữa hai sườn núi. Sang bản thạch cao, nắng chỉ còn vương trên ngọn cỏ. Sắc son giờ nằm trên vai áo người gùi củi.
-
-| **Giấy Tuyên · Codex** | **Thạch cao · Codex** |
-|:---:|:---:|
-| [![Bốn tiều phu trên dốc, xa xa là chợ ven sông dưới mặt trời son.](docs/art/qua_deo_ngang_A.webp)](docs/art/qua_deo_ngang_A.png) | [![Người áo son gùi củi dưới vách đá, bên kia sông có hai nếp nhà.](docs/art/qua_deo_ngang_B.webp)](docs/art/qua_deo_ngang_B.png) |
-
-Nhìn qua sông, bạn sẽ thấy một mái chợ rồi hai nếp nhà. Chính quãng bờ vắng ở giữa gợi hai chữ “lác đác” trong thơ Bà Huyện Thanh Quan.
-
-## Dàn nhạc trong bóng đêm
-
-*C · Đêm Màng Tơ · Gemini*
-
-Một dải sáng lách qua khe cửa phòng hòa nhạc. Hãy tìm người kéo vĩ cầm quàng khăn san hô giữa những vòng rãnh đĩa than, rồi nhìn vào bóng người ấy để thấy cả một thánh đường.
-
-| Khe cửa phòng hòa nhạc | Đấu trường đĩa than khuông nhạc | Mặt cắt chiếc hộp nhạc cổ | Bóng đổ thánh đường giao hưởng | Cầu thang phím dương cầm |
-| --- | --- | --- | --- | --- |
-| [![Khe cửa phòng hòa nhạc](docs/art/orchestra-01.webp)](docs/art/orchestra-01.jpg) | [![Đấu trường đĩa than khuông nhạc](docs/art/orchestra-02.webp)](docs/art/orchestra-02.jpg) | [![Mặt cắt chiếc hộp nhạc cổ](docs/art/orchestra-03.webp)](docs/art/orchestra-03.jpg) | [![Bóng đổ thánh đường giao hưởng](docs/art/orchestra-04.webp)](docs/art/orchestra-04.jpg) | [![Cầu thang phím dương cầm](docs/art/orchestra-05.webp)](docs/art/orchestra-05.jpg) |
-
-Nhóm C mặc định tạo bốn tranh dọc 9:16 không chữ. Mỗi tranh có góc nhìn riêng. Tranh đầu qua thẩm định làm mẫu chất liệu và màu sắc cho cả bộ.
-
-## Thần thú & Chủ nhân
-
-*C · Mặc Lục Tùng & Chu Sa · Codex*
-
-Hãy tìm dải khăn son. Dưới chín đuôi hồ ly, bên môi Cự Côn hay trên thành cổ khắc vào mai Long Quy, người chủ vẫn chỉ khẽ nâng tay. Đến Kỳ Lân chín sừng cũng cúi đầu.
-
-| Cửu Vĩ Linh Hồ | Cự Côn | Thần Phượng và Long Quy | Kỳ Lân chín sừng |
-| --- | --- | --- | --- |
-| [![Cửu Vĩ Linh Hồ](docs/art/beasts-01.webp)](docs/art/beasts-01.png) | [![Cự Côn](docs/art/beasts-02.webp)](docs/art/beasts-02.png) | [![Thần Phượng và Long Quy](docs/art/beasts-03.webp)](docs/art/beasts-03.png) | [![Kỳ Lân chín sừng](docs/art/beasts-04.webp)](docs/art/beasts-04.png) |
 
 ## Bộ ảnh tham chiếu
 
@@ -85,11 +91,11 @@ Một ô cửa ấm giữa trời tuyết, chiếc ô đỏ cuối ngõ, chút x
 
 ## Bên trong Paper Notes
 
-Từ ý thơ, Paper Notes chọn góc nhìn, tỷ lệ và hai ảnh mẫu khác đề tài. Skill lưu bản kế hoạch bảy mục vào `PromptPlan.md` trước khi vẽ. Khi cảnh đã ổn, công cụ dàn chữ mới đặt nhan đề và phụ đề lên tranh. Bạn có thể thay chữ mà vẫn giữ nguyên cảnh.
+Với giấy Tuyên và thạch cao, Paper Notes dựng cảnh trước rồi dàn chữ riêng. Với Đêm tranh, skill mặc định đề xuất bốn bố cục khác nhau. Tranh đầu qua thẩm định làm mẫu màu sắc và chất liệu cho các tranh tiếp theo.
 
 Bước cuối xem lại ý thơ, chất liệu, tỷ lệ, chữ và cảm xúc. Codex có thể nhờ một trợ lý khác thẩm định nếu môi trường hỗ trợ. Gói tải có hai phông Minh Nguyên, 16 ảnh tham chiếu và bốn bản hoàn thiện.
 
-Tám ảnh tham chiếu đều do AI tạo. Gemini dựng hai bộ Thu điếu và Vân nhai cổ tự trong Antigravity. Cặp tranh Qua Đèo Ngang được tạo bằng ImageGen trong Codex. Phần chữ được dàn riêng bằng phông Minh Nguyên. Tranh tạo trong Codex có thể khác các mẫu này.
+Gemini tạo Thu điếu, Vân nhai cổ tự và Dàn nhạc trong bóng đêm. Các tranh còn lại trong 22 tác phẩm được tạo bằng Codex. Chữ trên poster được dàn riêng bằng phông Minh Nguyên.
 
 [**Tải skill · ZIP v1.1**](https://github.com/Data-Art-ember/paper-notes-poster/releases/latest/download/paper-notes-poster.zip)　·　[Xem bộ tranh](https://data-art-ember.github.io/paper-notes-poster/vi/)
 
